@@ -1,5 +1,5 @@
 ---
-title: Unix Directory Structure
+title: Linux and Unix Directory Structure
 category: Programming
 tags: [Computer Science, OS, Linux, Unix]
 date: 2016-09-30
@@ -100,14 +100,18 @@ Each running process has a subfolder in `/proc` which is named after its PID.
 
 ### sysfs
 
-| Directory                                         | Content                                     |
-|---------------------------------------------------|---------------------------------------------|
-| `/sys/block`                                      | Block devices                               |
-| `/sys/class/leds`                                 | Control LED's                               |
-| `/sys/class/gpio`                                 | GPIO's                                      |
-| `/sys/devices/system/cpu/<cpuN>/cpuidle/<stateN>` | CPU frequency states                        |
-| `/sys/device/<device>/power/wakeup`               | Wakeup events                               |
-| `/sys/devices/system/`                            | CPU's, clocks, ...                          |
-| `/sys/devices/virtual/`                           | This contains devices that are memory-based |
-| `/sys/devices/platform/`                          | Devices that are not connected over a bus   |
-| `/sys/power/state`                                | Read/set power state                        |
+| Directory                           | Content                                                 |
+--------------------------------------|---------------------------------------------------------|
+| `/sys/block`                        | Block devices                                           |
+| `/sys/class/`                       | Devices grouped by function (leds, gpio, tty, net, ...) |
+| `/sys/bus/`                         | Devices and drivers grouped by bus (PCI, USB, I2C, ...) |
+| `/sys/devices/`                     | Device Tree                                             |
+| `/sys/devices/system/cpu/`          | CPU information                                         |
+| `/sys/device/<device>/power/wakeup` | Wakeup events                                           |
+| `/sys/devices/system/`              | CPU's, clocks, ...                                      |
+| `/sys/devices/virtual/`             | This contains devices that are memory-based             |
+| `/sys/devices/platform/`            | Devices that are not connected over a bus               |
+| `/sys/firmware/`                    | firmware, ACPI, and device-tree data                    |
+| `/sys/module/`                      | Module parameters and reference count                   |
+| `/sys/power/state`                  | Read/set power state                                    |
+| `/sys/kernel/`                      | Kernel-wide settings                                    |
